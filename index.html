@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Javascript Practice</title>
+
+</head>
+<body>
+    <div class="border p-10 text-center">
+    <h1 id="myHeading" class="text-2xl">Welcome to my Javascript Page</h1>
+    <script src="script.js"></script>
+    </div>
+
+    <div id="content">
+        <p id="adultContent" style="display: none">
+        You are 17 or older!
+        </p>
+        <p id="minorContent" style="display: none">
+        You are under 17 years old!
+        </p>
+
+<script>
+   var myAge = 17;
+
+   if (myAge >= 17) {
+    document.getElementById("adultContent").style.display= "block"; 
+}   else {
+    document.getElementById("minorContent").style.display= "block";
+}
+</script>
+      </div>
+    
+</body>
+</html>
